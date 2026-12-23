@@ -4,19 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cutiibaby</title>
-<meta name="claude:search" content="Coming soon homepage for the baby products company Cutiibaby. Visitors see an announcement with an illustrated sleepy teddy bear on a crescent moon under hanging stars, a peek at high chairs, changing mats and feeding spoons, an email sign-up box and a link to follow on Instagram. Navy, sky blue and white with little stars and rounded lettering. A launch teaser or brand landing page.">
+<meta name="claude:search" content="Coming soon homepage for the baby products company Cutiibaby. Visitors see an announcement with an illustrated sleepy teddy bear on a crescent moon under hanging stars, drawings of a high chair, changing mat and feeding spoons, an email sign-up box and a link to follow on Instagram. Navy, sky blue and white with little stars and rounded lettering. A launch teaser or brand landing page.">
 <meta name="description" content="Something big is in the works. Cutiibaby, a new baby products company, is coming soon.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23d4ecff'/%3E%3Cg fill='%231c4a86'%3E%3Crect x='8' y='14' width='6' height='14' rx='3'/%3E%3Crect x='18' y='14' width='6' height='14' rx='3'/%3E%3C/g%3E%3Cpath transform='translate(16 7.5) scale(.3) translate(-224.5 -44)' fill='%2370a9e4' d='M224.24 55.66L216.88 59.4C215.91 59.89 214.73 59.72 214 59.16C213.15 58.49 212.74 57.5 213 56.24L214.45 49.23L211.71 46.49C210.57 45.34 209.25 44.41 208.73 42.78C208.27 41.38 208.91 39.64 210.39 39.26C213.07 38.57 215.65 38.36 218.44 37.91L221.36 32.11C222.02 30.79 222.95 29.85 224.26 29.73C227.64 29.43 228.19 33.93 230.59 37.5L238.34 38.63C239.52 38.8 240.13 39.89 240.22 40.66C240.37 41.95 240 42.71 239.25 43.62C238.05 45.11 236.82 46.48 235.23 47.62C234.33 48.25 233.96 49.05 234.18 50.14C234.93 53.74 235.89 57.88 234.12 59.11C233.34 59.66 232.25 59.85 231.33 59.37ZM224.24 55.66'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@600;700&display=swap">
 <style>
 :root{color-scheme:light;
   --navy:#1c4a86;--blue:#70a9e4;--pale:#d4ecff;--bg:#ffffff;--ink:#10305c}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth}
-body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:500 17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,p{margin:0}
-h1,h2,h3,.btn,.soon{font-family:Fredoka,"Arial Rounded MT Bold",system-ui,sans-serif;font-weight:600}
+body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:600 17px/1.55 Quicksand,"Varela Round",system-ui,sans-serif;overflow-x:clip}
+h1,h2,p{margin:0}
+h1,h2,.btn,.soon{font-family:inherit;font-weight:700}
+h1,h2{-webkit-text-stroke:.022em currentColor;letter-spacing:-.01em}
 h1{font-size:clamp(38px,5.4vw,60px);line-height:1.05;text-wrap:balance}
 h2{font-size:clamp(32px,4vw,46px);line-height:1.08;text-wrap:balance}
 a{color:inherit}
@@ -34,17 +35,12 @@ nav a{display:flex;align-items:center;min-height:44px;font-weight:700;text-decor
 nav a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
 .soon{display:inline-block;padding:10px 24px;border-radius:26px;background:var(--navy);color:#fff;font-size:20px}
 .lead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:24px;align-items:center}
-.lead p{font-size:19px;max-width:34ch;margin:18px 0 28px}
+.lead p{font-size:19px;max-width:38ch;margin:18px 0 28px;text-wrap:pretty}
 .btn{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:26px;background:var(--navy);color:#fff;font-size:18px;text-decoration:none}
 .btn:hover{background:var(--ink)}
 
-.peek{padding-top:clamp(44px,6vw,76px)}
-.range{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(28px,4vw,44px)}
-.range article{padding:36px clamp(16px,3vw,48px) 40px;background:var(--pale)}
-.range article:nth-child(2){background:var(--blue)}
-.range svg{max-width:260px;margin:0 auto 20px}
-.range h3{font-size:24px;line-height:1.2}
-.range p{margin-top:4px}
+.peek{background:var(--pale);padding-block:clamp(40px,6vw,80px)}
+.peek .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,7vw,110px);align-items:center;max-width:1000px}
 
 .ig{width:26px;height:26px;flex:none}
 #iglink{min-width:44px;justify-content:center;margin-right:-9px;color:var(--navy)}
@@ -68,9 +64,8 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:cen
 .sway.b{animation-duration:6.5s;animation-direction:alternate-reverse}
 @keyframes sway{from{transform:rotate(-1.5deg)}to{transform:rotate(1.5deg)}}
 @media(prefers-reduced-motion:reduce){.sway{animation:none}html{scroll-behavior:auto}}
-@media(min-width:601px){.lead svg{overflow:visible}}
-@media(max-width:600px){.lead{grid-template-columns:minmax(0,1fr)}.lead{padding-top:36px}
-  .range{grid-template-columns:minmax(0,1fr)}.range article{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;align-items:center;padding-block:24px;padding-inline:max(5vw,16px)}.range svg{margin:0}}
+@media(min-width:601px){.lead{padding-block:28px}.lead svg{overflow:visible}}
+@media(max-width:600px){.lead{grid-template-columns:minmax(0,1fr)}.lead{padding-top:36px}}
 </style>
 </head>
 <body>
@@ -79,7 +74,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:cen
 <div class="top" id="top">
   <header class="wrap">
     <a class="logo" href="#top" aria-label="Cutiibaby home"><svg viewBox="28 26 518 154" aria-hidden="true"><use href="#logo"/></svg></a>
-    <nav aria-label="Main"><a href="#peek">Products</a><a id="iglink" aria-label="Cutiibaby on Instagram" hidden><svg class="ig" viewBox="0 0 24 24" aria-hidden="true"><use href="#ig"/></svg></a></nav>
+    <nav aria-label="Main"><a id="iglink" aria-label="Cutiibaby on Instagram" hidden><svg class="ig" viewBox="0 0 24 24" aria-hidden="true"><use href="#ig"/></svg></a></nav>
   </header>
 </div>
 
@@ -135,11 +130,9 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:cen
   </div>
 </main>
 
-<section class="peek" id="peek">
-  <h2 class="wrap">A peek at what’s coming</h2>
-  <div class="range">
-    <article>
-      <svg viewBox="0 0 240 220" aria-hidden="true">
+<section class="peek" aria-label="Products">
+  <div class="wrap">
+      <svg viewBox="0 0 240 220" role="img" aria-label="High chair">
         <g fill="none" stroke-linecap="round" stroke-width="11"><path stroke="#dba878" d="M88 138L58 208M152 138L182 208"/><path stroke="#c08c5b" stroke-width="9" d="M74 178H166"/></g>
         <path fill="#1c4a86" d="M76 40Q76 12 104 12H136Q164 12 164 40L170 126Q170 146 150 146H90Q70 146 70 126Z"/>
         <path fill="#0b2850" opacity=".35" d="M142 13Q164 16 164 40L170 126Q170 146 150 146H132Q152 90 142 13Z"/>
@@ -148,27 +141,18 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:cen
         <rect x="40" y="94" width="160" height="26" rx="13" fill="#fff"/><path fill="#c3dcf5" d="M42 111Q46 120 54 120H186Q194 120 198 111Z"/>
         <path fill="#70a9e4" d="M132 94V80H154V94Z"/><path fill="none" stroke="#70a9e4" stroke-width="5" d="M154 83q10 0 8 9"/>
       </svg>
-      <div><h3>High chairs</h3><p>A comfy seat at the family table.</p></div>
-    </article>
-    <article>
-      <svg viewBox="0 0 240 220" aria-hidden="true"><g transform="rotate(-62 120 110)">
-        <rect x="62" y="16" width="124" height="196" rx="30" fill="#10305c" opacity=".22"/>
+      <svg viewBox="0 0 240 220" role="img" aria-label="Changing mat"><g transform="rotate(-62 120 110)">
         <rect x="56" y="10" width="124" height="196" rx="30" fill="#fff"/>
-        <path fill="#d4ecff" d="M150 10Q180 10 180 40V176Q180 206 150 206H138Q164 196 164 170V46Q164 20 138 10Z"/>
+        <path fill="#b3d2f0" d="M150 10Q180 10 180 40V176Q180 206 150 206H138Q164 196 164 170V46Q164 20 138 10Z"/>
         <path fill="#1c4a86" d="M92 26H144Q158 26 156 42Q146 108 156 174Q158 190 144 190H92Q78 190 80 174Q90 108 80 42Q78 26 92 26Z"/>
         <use href="#star" fill="#fff" transform="translate(100 46) scale(0.6) translate(-224.5 -44)"/><use href="#star" fill="#70a9e4" transform="translate(136 60) scale(0.45) translate(-224.5 -44)"/><use href="#star" fill="#70a9e4" transform="translate(106 78) scale(0.45) translate(-224.5 -44)"/><use href="#star" fill="#fff" transform="translate(132 92) scale(0.6) translate(-224.5 -44)"/><use href="#star" fill="#fff" transform="translate(104 150) scale(0.6) translate(-224.5 -44)"/><use href="#star" fill="#70a9e4" transform="translate(134 146) scale(0.45) translate(-224.5 -44)"/><use href="#star" fill="#fff" transform="translate(130 174) scale(0.55) translate(-224.5 -44)"/><use href="#star" fill="#70a9e4" transform="translate(98 176) scale(0.4) translate(-224.5 -44)"/>
         <path fill="#70a9e4" d="M57 110H179V126H57Z"/><rect x="106" y="105" width="24" height="26" rx="6" fill="#fff"/><rect x="112" y="111" width="12" height="14" rx="3" fill="#70a9e4"/>
       </g></svg>
-      <div><h3>Changing mats</h3><p>Soft, starry and ready for wrigglers.</p></div>
-    </article>
-    <article>
-      <svg viewBox="0 0 240 220" aria-hidden="true">
+      <svg viewBox="0 0 240 220" role="img" aria-label="Feeding spoons">
         <g transform="rotate(-24 120 250)"><rect x="111" y="84" width="18" height="122" rx="9" fill="#70a9e4"/><path fill="#70a9e4" d="M120 16C144 16 150 40 148 58C146 80 132 92 120 92S94 80 92 58C90 40 96 16 120 16Z"/><ellipse cx="120" cy="53" rx="17" ry="25" fill="#4d8bcb"/></g>
         <g transform="rotate(24 120 250)"><rect x="111" y="84" width="18" height="122" rx="9" fill="#fff"/><path fill="#fff" d="M120 16C144 16 150 40 148 58C146 80 132 92 120 92S94 80 92 58C90 40 96 16 120 16Z"/><ellipse cx="120" cy="53" rx="17" ry="25" fill="#c3dcf5"/></g>
         <rect x="110" y="84" width="20" height="128" rx="10" fill="#1c4a86"/><path fill="#1c4a86" d="M120 10C146 10 152 36 150 55C148 80 133 92 120 92S92 80 90 55C88 36 94 10 120 10Z"/><ellipse cx="120" cy="50" rx="18" ry="27" fill="#0b2850"/><use href="#star" fill="#fff" transform="translate(120 190) scale(0.4) translate(-224.5 -44)"/>
       </svg>
-      <div><h3>Feeding spoons</h3><p>Little spoons for big first bites.</p></div>
-    </article>
   </div>
 </section>
 
