@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cutiibaby</title>
-<meta name="claude:search" content="Coming soon homepage for the baby products company Cutiibaby. Visitors see an announcement with two illustrated swaddled babies under a star mobile and a link to follow on Instagram. Navy, sky blue and white with little stars and rounded lettering. A launch teaser or brand landing page.">
+<meta name="claude:search" content="Coming soon homepage for the baby products company Cutiibaby. Visitors see an announcement with two illustrated swaddled babies under a star mobile, an email sign-up box and a link to follow on Instagram. Navy, sky blue and white with little stars and rounded lettering. A launch teaser or brand landing page.">
 <meta name="description" content="Something big is in the works. Cutiibaby, a new baby products company, is coming soon.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23d4ecff'/%3E%3Cg fill='%231c4a86'%3E%3Crect x='8' y='14' width='6' height='14' rx='3'/%3E%3Crect x='18' y='14' width='6' height='14' rx='3'/%3E%3C/g%3E%3Cpath transform='translate(16 7.5) scale(.3) translate(-224.5 -44)' fill='%2370a9e4' d='M224.24 55.66L216.88 59.4C215.91 59.89 214.73 59.72 214 59.16C213.15 58.49 212.74 57.5 213 56.24L214.45 49.23L211.71 46.49C210.57 45.34 209.25 44.41 208.73 42.78C208.27 41.38 208.91 39.64 210.39 39.26C213.07 38.57 215.65 38.36 218.44 37.91L221.36 32.11C222.02 30.79 222.95 29.85 224.26 29.73C227.64 29.43 228.19 33.93 230.59 37.5L238.34 38.63C239.52 38.8 240.13 39.89 240.22 40.66C240.37 41.95 240 42.71 239.25 43.62C238.05 45.11 236.82 46.48 235.23 47.62C234.33 48.25 233.96 49.05 234.18 50.14C234.93 53.74 235.89 57.88 234.12 59.11C233.34 59.66 232.25 59.85 231.33 59.37ZM224.24 55.66'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@500;700&display=swap">
@@ -80,7 +80,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:cen
         <form id="signup" method="post" target="_blank" hidden>
           <label for="email">Be the first to know when we launch</label>
           <div class="row"><input id="email" type="email" autocomplete="email" placeholder="Your email address" required><button class="btn">Sign up</button></div>
-          <small>We’ll only email you about Cutiibaby. Unsubscribe any time.</small>
+          <small>We’ll only email you about Cutiibaby. Reply to any of them to be taken off the list.</small>
         </form>
       </div>
       <svg viewBox="0 0 640 580" role="img" aria-label="Two sleeping babies in swaddles, side by side, under a hanging mobile with a cloud, a star and a moon">
@@ -138,10 +138,10 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:cen
     instagram: 'https://www.instagram.com/cutiibabyofficial/',
     tiktok: '',     // 'https://www.tiktok.com/@...'
     email: '',      // 'name@example.com'
-    // Sign-up box: the form address from your mailing service (Mailchimp, Klaviyo, ...),
-    // and the name it gives the email field. The box stays hidden while signup is empty.
-    signup: '',
-    signupField: 'EMAIL',
+    // Sign-up box: posts to a Google Form, which adds each email to its linked Google Sheet.
+    // signupField is the form's question id. The box is hidden while signup is empty.
+    signup: 'https://docs.google.com/forms/d/e/1FAIpQLScyOFW8IY01KGRRI1tRI5swNcdRaazpgLdKvj-oRgOG1_j97A/formResponse',
+    signupField: 'entry.228128185',
   };
   const items = [
     ['Visit the shop', brand.shop],
