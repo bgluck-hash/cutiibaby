@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Cutiibaby</title>
-<meta name="claude:search" content="Coming soon homepage for the baby products company Cutiibaby. Visitors see an announcement with two illustrated swaddled babies under a star mobile, an email sign-up box and a link to follow on Instagram. Navy, sky blue and white with little stars and rounded lettering. A launch teaser or brand landing page.">
+<meta name="claude:search" content="Coming soon homepage for the baby products company Cutiibaby. Visitors see an announcement with an illustrated sleepy teddy bear on a crescent moon under hanging stars, an email sign-up box and a link to follow on Instagram. Navy, sky blue and white with little stars and rounded lettering. A launch teaser or brand landing page.">
 <meta name="description" content="Something big is in the works. Cutiibaby, a new baby products company, is coming soon.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23d4ecff'/%3E%3Cg fill='%231c4a86'%3E%3Crect x='8' y='14' width='6' height='14' rx='3'/%3E%3Crect x='18' y='14' width='6' height='14' rx='3'/%3E%3C/g%3E%3Cpath transform='translate(16 7.5) scale(.3) translate(-224.5 -44)' fill='%2370a9e4' d='M224.24 55.66L216.88 59.4C215.91 59.89 214.73 59.72 214 59.16C213.15 58.49 212.74 57.5 213 56.24L214.45 49.23L211.71 46.49C210.57 45.34 209.25 44.41 208.73 42.78C208.27 41.38 208.91 39.64 210.39 39.26C213.07 38.57 215.65 38.36 218.44 37.91L221.36 32.11C222.02 30.79 222.95 29.85 224.26 29.73C227.64 29.43 228.19 33.93 230.59 37.5L238.34 38.63C239.52 38.8 240.13 39.89 240.22 40.66C240.37 41.95 240 42.71 239.25 43.62C238.05 45.11 236.82 46.48 235.23 47.62C234.33 48.25 233.96 49.05 234.18 50.14C234.93 53.74 235.89 57.88 234.12 59.11C233.34 59.66 232.25 59.85 231.33 59.37ZM224.24 55.66'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@500;700&display=swap">
@@ -83,38 +83,40 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:cen
           <small>We’ll only email you about Cutiibaby. Reply to any of them to be taken off the list.</small>
         </form>
       </div>
-      <svg viewBox="0 0 640 580" role="img" aria-label="Two sleeping babies in swaddles, side by side, under a hanging mobile with a cloud, a star and a moon">
+      <svg viewBox="0 0 640 580" role="img" aria-label="A sleepy teddy bear in star pyjamas hugging a star on a crescent moon, with stars hanging above">
         <defs>
-          <path id="sw" d="M26 196C14 128 186 128 174 196C190 276 164 392 100 396C36 392 10 276 26 196Z"/>
-          <clipPath id="cs"><use href="#sw"/></clipPath>
+          <mask id="cut"><rect width="640" height="580" fill="#fff"/><circle cx="392" cy="262" r="186" fill="#000"/></mask>
+          <mask id="cut2"><rect width="640" height="580" fill="#fff"/><circle cx="296" cy="296" r="216" fill="#000"/></mask>
           <pattern id="dots" width="44" height="44" patternUnits="userSpaceOnUse"><use href="#star" fill="#fff" transform="translate(11 11) scale(.5) translate(-224.5 -44)"/><use href="#star" fill="#70a9e4" transform="translate(33 33) scale(.5) translate(-224.5 -44)"/></pattern>
-          <pattern id="bars" width="30" height="30" patternUnits="userSpaceOnUse" patternTransform="rotate(-14)"><rect width="30" height="11" fill="#70a9e4"/></pattern>
-          <g id="face" fill="none" stroke="#10305c" stroke-width="5" stroke-linecap="round">
-            <path d="M62 104q11 10 22 0M116 104q11 10 22 0M90 124q10 9 20 0"/>
-          </g>
+          <path id="pj" d="M330 340C318 380 312 420 324 446C340 470 444 470 460 446C472 420 466 380 454 340C430 318 354 318 330 340Z"/>
+          <clipPath id="cp"><use href="#pj"/></clipPath>
         </defs>
-        <circle cx="330" cy="330" r="236" fill="#9cc6f0"/>
-        <g stroke="#10305c" stroke-width="3" style="stroke:var(--ink)">
-          <g class="sway"><path d="M120 -400V92"/><path stroke="none" fill="#fff" d="M84 142a24 24 0 0 1 4-47a34 34 0 0 1 62 6a21 21 0 0 1 4 41Z"/></g>
-          <g class="sway b"><path d="M330 -400V34"/><use href="#star" stroke="none" fill="#fff" transform="translate(330 30) scale(2.9) translate(-224.5 -29.7)"/></g>
-          <g class="sway"><path d="M540 -400V96"/><path stroke="none" fill="#d4ecff" d="M552 94a40 40 0 1 0 26 60a34 34 0 0 1-26-60Z"/></g>
+        <circle cx="330" cy="310" r="250" fill="#8bbbec"/>
+        <g mask="url(#cut)"><circle cx="314" cy="310" r="226" fill="#fff"/><circle cx="314" cy="310" r="226" fill="#d4ecff" mask="url(#cut2)"/><g fill="#d4ecff"><circle cx="146" cy="300" r="17"/><circle cx="176" cy="392" r="24"/><circle cx="158" cy="232" r="9"/><circle cx="262" cy="486" r="14"/></g></g>
+        <g stroke-width="3" style="stroke:var(--ink)">
+          <g class="sway"><path d="M392 -400V62"/><use href="#star" stroke="none" fill="#fff" transform="translate(392 56) scale(2.5) translate(-224.5 -29.7)"/></g>
+          <g class="sway b"><path d="M506 -400V120"/><use href="#star" stroke="none" fill="#1c4a86" transform="translate(506 115) scale(1.7) translate(-224.5 -29.7)"/></g>
+          <g class="sway"><path d="M290 -400V126"/><use href="#star" stroke="none" fill="#d4ecff" transform="translate(290 122) scale(1.5) translate(-224.5 -29.7)"/></g>
         </g>
-        <path fill="#fff" d="M40 520C40 440 150 470 320 470S600 440 600 520S500 572 320 572S40 590 40 520Z"/>
-        <path fill="#d4ecff" d="M44 536C90 580 200 572 320 572S560 580 597 536C580 556 480 552 320 552S70 560 44 536Z"/>
-        <g transform="translate(116 128) rotate(-5 100 390)">
-          <use href="#sw" fill="#1c4a86"/>
-          <g clip-path="url(#cs)"><rect width="200" height="400" fill="url(#dots)"/><path fill="#0b2850" opacity=".28" d="M150 120C176 250 150 360 80 400H200V120Z"/><path fill="#2f66ab" d="M10 150C60 230 130 260 190 262V200C130 210 80 190 50 140Z"/><path fill="none" stroke="#0b2850" stroke-width="4" d="M8 160C60 240 130 264 192 264"/></g>
-          <circle cx="100" cy="98" r="70" fill="#f6c9a4"/><path fill="#e9ab82" d="M150 49A70 70 0 0 1 52 149A84 84 0 0 0 150 49Z" opacity=".55"/>
-          <circle cx="56" cy="122" r="11" fill="#f28c8c" opacity=".7"/><circle cx="144" cy="122" r="11" fill="#f28c8c" opacity=".7"/>
-          <path d="M100 30c-22-2-20-26-2-24c14 2 10 18 0 14" fill="none" stroke="#8a4a24" stroke-width="7" stroke-linecap="round"/><use href="#face"/>
+        <g transform="rotate(-5 392 450)">
+          <use href="#pj" fill="#1c4a86"/>
+          <g clip-path="url(#cp)"><rect x="300" y="300" width="180" height="180" fill="url(#dots)"/><path fill="#0b2850" opacity=".3" d="M436 310C462 370 452 440 390 480H490V310Z"/></g>
+          <g fill="#dba878"><circle cx="334" cy="214" r="27"/><circle cx="450" cy="214" r="27"/></g>
+          <g fill="#f7ddc0"><circle cx="334" cy="214" r="14"/><circle cx="450" cy="214" r="14"/></g>
+          <ellipse cx="392" cy="268" rx="80" ry="72" fill="#e8bb8c"/>
+          <path fill="#dba878" d="M448 217A80 72 0 0 1 336 319A98 90 0 0 0 448 217Z"/>
+          <ellipse cx="392" cy="290" rx="35" ry="27" fill="#fbe8d2"/>
+          <path fill="#10305c" d="M380 276q12-7 24 0q-2 12-12 14q-10-2-12-14Z"/>
+          <g fill="none" stroke="#10305c" stroke-width="5" stroke-linecap="round"><path d="M340 262q11 10 22 0M422 262q11 10 22 0M392 290v7M381 299q11 9 22 0"/></g>
+          <g fill="#f28c8c" opacity=".6"><circle cx="336" cy="286" r="11"/><circle cx="448" cy="286" r="11"/></g>
+          <use href="#star" fill="#d4ecff" transform="translate(392 348) scale(2.7) translate(-224.5 -29.7)"/>
+          <g fill="none" stroke-linecap="round" stroke-width="30"><path stroke="#2f66ab" d="M334 356Q328 392 358 398M450 356Q456 392 426 398"/><path stroke="#e8bb8c" d="M361 399h3M423 399h-3"/></g>
+          <g fill="#e8bb8c"><ellipse cx="342" cy="456" rx="30" ry="27"/><ellipse cx="442" cy="456" rx="30" ry="27"/></g>
+          <g fill="#fbe8d2"><ellipse cx="342" cy="459" rx="16" ry="14"/><ellipse cx="442" cy="459" rx="16" ry="14"/></g>
         </g>
-        <g transform="translate(330 128) rotate(5 100 390)">
-          <use href="#sw" fill="#ffffff"/>
-          <g clip-path="url(#cs)"><rect width="200" height="400" fill="url(#bars)"/><path fill="#1c4a86" opacity=".28" d="M150 120C176 250 150 360 80 400H200V120Z"/><path fill="#d4ecff" d="M190 150C140 230 70 260 10 262V200C70 210 120 190 150 140Z"/><path fill="none" stroke="#1c4a86" stroke-width="4" d="M192 160C140 240 70 264 8 264"/></g>
-          <circle cx="100" cy="98" r="70" fill="#9a5f3c"/><path fill="#6f3f25" d="M150 49A70 70 0 0 1 52 149A84 84 0 0 0 150 49Z" opacity=".5"/>
-          <path fill="#33191a" d="M33 78C36 20 164 20 167 78C150 52 128 62 118 50C104 64 88 50 78 58C62 54 46 58 33 78Z"/>
-          <circle cx="56" cy="122" r="11" fill="#e0605f" opacity=".6"/><circle cx="144" cy="122" r="11" fill="#e0605f" opacity=".6"/><use href="#face"/>
-        </g>
+        <path fill="#fff" d="M396 566a34 34 0 0 1 4-68a48 48 0 0 1 88-16a40 40 0 0 1 66 22a31 31 0 0 1 4 62Z"/>
+        <path fill="#d4ecff" d="M364 540a34 34 0 0 0 32 26H558a31 31 0 0 0 30-24q-14 10-34 8H400q-22 0-36-10Z"/>
+        <path fill="#fff" d="M72 540a27 27 0 0 1 3-54a38 38 0 0 1 70-12a32 32 0 0 1 52 18a24 24 0 0 1 3 48Z"/>
       </svg>
     </div>
   </div>
